@@ -1,0 +1,12 @@
+# Secret keys: never upload these
+.env
+.streamlit/secrets.toml
+
+# Python junk
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Computer junk
+.DS_Store
